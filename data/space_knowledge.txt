@@ -1,0 +1,133 @@
+# Space & Astronomy Knowledge Base
+
+## The Solar System
+
+The Solar System consists of the Sun and all the objects that orbit it, including eight planets, dwarf planets, moons, asteroids, and comets. It formed approximately 4.6 billion years ago from the gravitational collapse of a giant molecular cloud.
+
+### The Sun
+The Sun is a G-type main-sequence star (G2V) located at the center of our Solar System. It has a diameter of about 1.39 million kilometers and accounts for 99.86% of the Solar System's total mass. The Sun's core temperature reaches approximately 15 million degrees Celsius, where nuclear fusion converts hydrogen into helium, releasing enormous energy. The Sun's surface, called the photosphere, has a temperature of about 5,500°C. The Sun's outer atmosphere, the corona, can exceed 1 million°C and is the source of the solar wind.
+
+### The Eight Planets
+1. Mercury – The smallest planet and closest to the Sun. It has no atmosphere and extreme temperature swings from -180°C to 430°C. A year on Mercury lasts only 88 Earth days.
+2. Venus – The hottest planet due to its thick CO2 atmosphere and greenhouse effect, with surface temperatures around 465°C. It rotates in the opposite direction to most planets.
+3. Earth – The only known planet to harbor life. It has a protective magnetic field, liquid water, and an oxygen-rich atmosphere. Earth's Moon stabilizes its axial tilt.
+4. Mars – Known as the Red Planet due to iron oxide on its surface. It has the tallest volcano in the Solar System, Olympus Mons (21 km high), and the longest canyon, Valles Marineris.
+5. Jupiter – The largest planet, a gas giant with a mass greater than all other planets combined. The Great Red Spot is a storm that has lasted over 350 years. Jupiter has 95 known moons, including Europa, which may have a subsurface ocean.
+6. Saturn – Famous for its stunning ring system made of ice and rock particles. Saturn is the least dense planet and would float on water. It has 146 known moons; Titan has a thick atmosphere and liquid methane lakes.
+7. Uranus – An ice giant that rotates on its side with an axial tilt of 98 degrees. Its atmosphere contains methane, giving it a blue-green color.
+8. Neptune – The windiest planet, with winds reaching 2,100 km/h. It has a large storm called the Great Dark Spot and its moon Triton orbits in a retrograde direction.
+
+## Stars and Stellar Evolution
+
+Stars are massive balls of plasma held together by gravity, powered by nuclear fusion in their cores. They are classified by spectral type: O, B, A, F, G, K, M (from hottest to coolest).
+
+### Life Cycle of a Star
+- **Nebula**: Stars are born in clouds of gas and dust called nebulae.
+- **Protostar**: Gravity pulls material together, heating the core.
+- **Main Sequence**: Hydrogen fusion begins. Stars spend most of their lives here. The Sun has been on the main sequence for ~4.6 billion years and will remain for another ~5 billion.
+- **Red Giant/Supergiant**: When hydrogen runs out, the star expands dramatically.
+- **For low/medium mass stars**: They shed outer layers, forming a planetary nebula, leaving a white dwarf.
+- **For high mass stars**: They explode in a supernova, leaving either a neutron star or a black hole.
+
+### Types of Stars
+- **White Dwarfs**: Earth-sized remnants of medium stars. Extremely dense with no fusion occurring.
+- **Neutron Stars**: Incredibly dense remnants of massive stars. A teaspoon of neutron star material would weigh about a billion tons. Pulsars are rotating neutron stars.
+- **Black Holes**: Regions where gravity is so strong that not even light can escape. The boundary is called the event horizon. The supermassive black hole at the center of the Milky Way is called Sagittarius A*, with a mass of 4 million solar masses.
+
+## Galaxies
+
+A galaxy is a gravitationally bound system of stars, gas, dust, and dark matter. There are estimated to be over 2 trillion galaxies in the observable universe.
+
+### The Milky Way
+Our galaxy is a barred spiral galaxy about 100,000 light-years in diameter, containing 200–400 billion stars. The Solar System is located in the Orion Arm, about 26,000 light-years from the galactic center.
+
+### Types of Galaxies
+- **Spiral Galaxies**: Have arms of stars winding outward (e.g., Milky Way, Andromeda).
+- **Elliptical Galaxies**: Smooth, egg-shaped, ranging from nearly circular to elongated.
+- **Irregular Galaxies**: No distinct shape; often formed by gravitational interactions (e.g., Large Magellanic Cloud).
+
+### The Andromeda Galaxy
+The Andromeda Galaxy (M31) is the nearest large galaxy to the Milky Way, about 2.537 million light-years away. It is on a collision course with the Milky Way and is expected to merge in approximately 4.5 billion years.
+
+## The Universe
+
+### The Big Bang
+The Big Bang is the prevailing cosmological model for the universe's origin. About 13.8 billion years ago, the universe began from an extremely hot, dense state and has been expanding ever since. Evidence includes the cosmic microwave background (CMB) radiation and the observed redshift of distant galaxies.
+
+### Dark Matter and Dark Energy
+- **Dark Matter**: Invisible matter that does not emit light but exerts gravitational effects. It makes up about 27% of the universe's total mass-energy content. Evidence comes from galaxy rotation curves and gravitational lensing.
+- **Dark Energy**: A mysterious force causing the universe's expansion to accelerate. It constitutes about 68% of the universe. Ordinary matter makes up only about 5%.
+
+### The Observable Universe
+The observable universe has a radius of about 46.5 billion light-years, though the universe itself may be infinite. The cosmic web — the large-scale structure — consists of filaments of galaxies separated by vast voids.
+
+## Space Exploration
+
+### Key Milestones
+- **1957**: Sputnik 1, the first artificial satellite, launched by the Soviet Union.
+- **1961**: Yuri Gagarin became the first human in space aboard Vostok 1.
+- **1969**: Apollo 11 landed the first humans on the Moon. Neil Armstrong and Buzz Aldrin walked on the lunar surface on July 20, 1969.
+- **1971**: The first space station, Salyut 1, was launched by the Soviet Union.
+- **1977**: Voyager 1 and 2 launched; Voyager 1 is now in interstellar space.
+- **1990**: Hubble Space Telescope launched, revolutionizing astronomy.
+- **1998**: Construction began on the International Space Station (ISS).
+- **2021**: James Webb Space Telescope (JWST) launched; it observes in infrared and can see some of the earliest galaxies.
+- **2024**: Artemis program aims to return humans to the Moon.
+
+### Mars Exploration
+Mars has been explored by numerous rovers: Sojourner (1997), Spirit and Opportunity (2004), Curiosity (2012, still active), and Perseverance (2021). Perseverance is searching for signs of ancient microbial life and collecting samples for a future return mission.
+
+### The International Space Station (ISS)
+The ISS orbits Earth at about 408 km altitude at 28,000 km/h, completing 15.5 orbits per day. It has been continuously inhabited since November 2000 and serves as a microgravity research laboratory.
+
+## Black Holes
+
+Black holes form when massive stars collapse under their own gravity at the end of their lives. They are characterized by:
+- **Singularity**: The point of infinite density at the center.
+- **Event Horizon**: The boundary beyond which nothing can escape.
+- **Schwarzschild Radius**: The radius of the event horizon.
+- **Hawking Radiation**: Theoretical radiation emitted by black holes due to quantum effects near the event horizon, proposed by Stephen Hawking.
+
+The first image of a black hole was captured in 2019 by the Event Horizon Telescope — it showed the supermassive black hole M87*, 55 million light-years away.
+
+## Exoplanets
+
+Exoplanets are planets orbiting stars other than the Sun. Over 5,500 confirmed exoplanets have been discovered. Detection methods include:
+- **Transit Method**: Detecting the dimming of starlight as a planet passes in front.
+- **Radial Velocity**: Detecting the "wobble" of a star caused by a planet's gravity.
+- **Direct Imaging**: Directly photographing the planet.
+
+The habitable zone (or "Goldilocks zone") is the region around a star where liquid water could exist on a planet's surface. Notable exoplanets include Proxima Centauri b (closest known exoplanet, 4.24 light-years away) and the TRAPPIST-1 system (7 Earth-sized planets, 3 in the habitable zone).
+
+## Light and Telescopes
+
+A light-year is the distance light travels in one year — approximately 9.46 trillion kilometers. Light from the Sun takes about 8 minutes to reach Earth. Light from the nearest star, Proxima Centauri, takes 4.24 years.
+
+### Types of Telescopes
+- **Optical Telescopes**: Detect visible light (e.g., Hubble, ground-based observatories).
+- **Radio Telescopes**: Detect radio waves from space (e.g., Very Large Array).
+- **X-ray Telescopes**: Observe high-energy phenomena like black holes (e.g., Chandra X-ray Observatory).
+- **Infrared Telescopes**: See through dust clouds; the James Webb Space Telescope operates primarily in infrared.
+
+## Moons
+
+Earth's Moon is 384,400 km away and is the fifth largest moon in the Solar System. It stabilizes Earth's axial tilt and drives tides. It is believed to have formed from debris after a Mars-sized body (Theia) collided with early Earth.
+
+Notable moons in the Solar System:
+- **Europa (Jupiter)**: Has a subsurface ocean of liquid water under an icy crust; a top candidate for extraterrestrial life.
+- **Titan (Saturn)**: Has a thick atmosphere and lakes of liquid methane/ethane; the only moon with a dense atmosphere.
+- **Io (Jupiter)**: The most volcanically active body in the Solar System.
+- **Enceladus (Saturn)**: Has geysers of water vapor erupting from its south pole, suggesting a subsurface ocean.
+- **Ganymede (Jupiter)**: The largest moon in the Solar System, bigger than Mercury.
+
+## Comets and Asteroids
+
+**Comets** are icy bodies from the outer Solar System. When they approach the Sun, they develop a glowing coma and tail. Halley's Comet is visible from Earth every ~75 years; its next appearance is in 2061.
+
+**Asteroids** are rocky bodies mostly found in the Asteroid Belt between Mars and Jupiter. The largest asteroid is Ceres, which is also classified as a dwarf planet.
+
+**Meteoroids** are small particles in space. When they enter Earth's atmosphere, they become meteors (shooting stars). Meteorites are those that land on Earth.
+
+## Dwarf Planets
+
+Dwarf planets orbit the Sun but haven't cleared their orbital neighborhood. The IAU recognizes 5: Pluto, Eris, Haumea, Makemake, and Ceres. Pluto was reclassified as a dwarf planet in 2006. NASA's New Horizons mission flew by Pluto in 2015, revealing mountains and a heart-shaped nitrogen ice plain.
